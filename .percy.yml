@@ -1,0 +1,15 @@
+version: 2
+
+snapshot:
+  widths:
+    - 375
+    - 640
+    - 768
+    - 992
+    - 1024
+    - 1280
+  min-height: 600
+
+percy:
+  # Snapshots grouped by component for easy diffing
+  # Run with: npx percy exec -- npx playwright test tests/pampers-env-parity/
