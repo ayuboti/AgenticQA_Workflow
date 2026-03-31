@@ -1,0 +1,1086 @@
+- generic [ref=e1]:
+  - generic:
+    - link "Skip to main content" [ref=e2] [cursor=pointer]:
+      - /url: "#to-main-content"
+    - link "Skip to search" [ref=e3] [cursor=pointer]:
+      - /url: "#to-search"
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - navigation [ref=e6]:
+        - generic [ref=e8]:
+          - link "Home" [ref=e10] [cursor=pointer]:
+            - /url: /en-us
+            - img [ref=e12]
+          - list [ref=e13]:
+            - listitem [ref=e14]:
+              - link "Products" [ref=e17] [cursor=pointer]:
+                - /url: /en-us/products
+                - generic [ref=e18]: Products
+            - listitem [ref=e19]:
+              - link "Pampers Rewards" [ref=e22] [cursor=pointer]:
+                - /url: /en-us/rewards
+                - generic [ref=e23]: Pampers Rewards
+            - listitem [ref=e24]:
+              - link "Pregnancy" [ref=e27] [cursor=pointer]:
+                - /url: /en-us/pregnancy
+                - generic [ref=e28]: Pregnancy
+            - listitem [ref=e29]:
+              - link "Parenting" [ref=e32] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e33]: Parenting
+            - listitem [ref=e34]:
+              - link "About Us" [ref=e37] [cursor=pointer]:
+                - /url: /en-us/about-us
+                - generic [ref=e38]: About Us
+            - listitem [ref=e39]:
+              - link "Sign in" [ref=e43] [cursor=pointer]:
+                - /url: /en-us/auth?flowname=register
+            - listitem [ref=e44]:
+              - generic [ref=e45]:
+                - link "Shop now" [ref=e46] [cursor=pointer]:
+                  - /url: /products
+                - button "Search" [ref=e47] [cursor=pointer]:
+                  - img [ref=e49]
+    - main [ref=e51]:
+      - generic [ref=e52]:
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e57]:
+              - generic [ref=e62]:
+                - img [ref=e66]
+                - generic [ref=e69]:
+                  - img [ref=e71]
+                  - heading [level=2] [ref=e72]: The app to solve your baby’s sleep
+                  - paragraph [ref=e73]: Say goodbye to sleepless nights with the award-winning baby sleep app from Pampers.
+                  - link [ref=e75] [cursor=pointer]:
+                    - /url: https://app.adjust.com/1ad5owjp?campaign=Homepage&adgroup=Hero_Banner&creative=7day_free_trial_Oct25&redirect=https%3A%2F%2Fwww.smartsleepcoach.com%2Fsleep-assessment%2Fpampers-bsod?utm_source=Pampers-Website%26utm_medium=Homepage%26utm_campaign=HeroBanner&web_traffic_source=direct
+                    - text: Try it for free
+              - generic [ref=e86]:
+                - heading "Spring into Savings" [level=1] [ref=e87]
+                - paragraph [ref=e88]: with the FREE Rewards App!
+                - link "Download now" [ref=e90] [cursor=pointer]:
+                  - /url: https://app.adjust.com/ysjv7c?campaign=Homepage&adgroup=Banner_Hero_Homepage&creative=Spring_Savings_APP_Banner_Mar2026&fallback=https%3A%2F%2Fwww.pampers.com%2Fen-us%2Fapp-qr-code&web_traffic_source=direct
+              - generic [ref=e95]:
+                - img [ref=e99]
+                - generic [ref=e102]:
+                  - heading [level=2] [ref=e103]: Save on Pampers
+                  - paragraph [ref=e104]: Get $10 off for every 10 diaper scans in Pampers Rewards App
+                  - link [ref=e106] [cursor=pointer]:
+                    - /url: https://app.adjust.com/ysjv7c?campaign=Homepage&adgroup=Banner_Hero_Homepage&creative=Download_App_Feb26&fallback=https%3A%2F%2Fwww.pampers.com%2Fen-us%2Fapp-qr-code&web_traffic_source=direct
+                    - text: Download now
+              - generic [ref=e111]:
+                - img [ref=e115]
+                - generic [ref=e118]:
+                  - img [ref=e120]
+                  - heading [level=2] [ref=e121]: The app to solve your baby’s sleep
+                  - paragraph [ref=e122]: Say goodbye to sleepless nights with the award-winning baby sleep app from Pampers.
+                  - link [ref=e124] [cursor=pointer]:
+                    - /url: https://app.adjust.com/1ad5owjp?campaign=Homepage&adgroup=Hero_Banner&creative=7day_free_trial_Oct25&redirect=https%3A%2F%2Fwww.smartsleepcoach.com%2Fsleep-assessment%2Fpampers-bsod?utm_source=Pampers-Website%26utm_medium=Homepage%26utm_campaign=HeroBanner&web_traffic_source=direct
+                    - text: Try it for free
+              - generic [ref=e135]:
+                - heading [level=1] [ref=e136]: Spring into Savings
+                - paragraph [ref=e137]: with the FREE Rewards App!
+                - link [ref=e139] [cursor=pointer]:
+                  - /url: https://app.adjust.com/ysjv7c?campaign=Homepage&adgroup=Banner_Hero_Homepage&creative=Spring_Savings_APP_Banner_Mar2026&fallback=https%3A%2F%2Fwww.pampers.com%2Fen-us%2Fapp-qr-code&web_traffic_source=direct
+                  - text: Download now
+              - generic [ref=e144]:
+                - img [ref=e148]
+                - generic [ref=e151]:
+                  - heading [level=2] [ref=e152]: Save on Pampers
+                  - paragraph [ref=e153]: Get $10 off for every 10 diaper scans in Pampers Rewards App
+                  - link [ref=e155] [cursor=pointer]:
+                    - /url: https://app.adjust.com/ysjv7c?campaign=Homepage&adgroup=Banner_Hero_Homepage&creative=Download_App_Feb26&fallback=https%3A%2F%2Fwww.pampers.com%2Fen-us%2Fapp-qr-code&web_traffic_source=direct
+                    - text: Download now
+              - generic [ref=e160]:
+                - img [ref=e164]
+                - generic [ref=e167]:
+                  - img [ref=e169]
+                  - heading [level=2] [ref=e170]: The app to solve your baby’s sleep
+                  - paragraph [ref=e171]: Say goodbye to sleepless nights with the award-winning baby sleep app from Pampers.
+                  - link [ref=e173] [cursor=pointer]:
+                    - /url: https://app.adjust.com/1ad5owjp?campaign=Homepage&adgroup=Hero_Banner&creative=7day_free_trial_Oct25&redirect=https%3A%2F%2Fwww.smartsleepcoach.com%2Fsleep-assessment%2Fpampers-bsod?utm_source=Pampers-Website%26utm_medium=Homepage%26utm_campaign=HeroBanner&web_traffic_source=direct
+                    - text: Try it for free
+            - tablist "Slide navigation" [ref=e174]:
+              - tab "Go to slide 1 of 3" [selected] [ref=e176] [cursor=pointer]: •
+              - tab "Go to slide 2 of 3" [ref=e178] [cursor=pointer]: •
+              - tab "Go to slide 3 of 3" [ref=e180] [cursor=pointer]: •
+          - generic:
+            - button "Go to previous slide" [ref=e181] [cursor=pointer]:
+              - img [ref=e183]
+            - button "Go to next slide" [ref=e185] [cursor=pointer]:
+              - img [ref=e187]
+        - generic [ref=e191]:
+          - generic [ref=e193]:
+            - generic [ref=e194]: Discover
+            - heading "Our Products" [level=2] [ref=e195]
+          - radiogroup [ref=e196]:
+            - generic [ref=e197]:
+              - radio "Pants" [ref=e198]
+              - generic [ref=e200] [cursor=pointer]: Pants
+            - generic [ref=e201]:
+              - radio "Diapers" [checked] [ref=e202]
+              - generic [ref=e204] [cursor=pointer]: Diapers
+            - generic [ref=e205]:
+              - radio "Wipes" [ref=e206]
+              - generic [ref=e208] [cursor=pointer]: Wipes
+          - generic [ref=e209]:
+            - generic [ref=e211]:
+              - generic [ref=e213]:
+                - heading "Pampers® Swaddlers™" [level=3] [ref=e214]
+                - generic [ref=e215]:
+                  - list [ref=e216]:
+                    - listitem [ref=e217]:
+                      - generic:
+                        - generic: DIAPERS
+                    - listitem [ref=e218]:
+                      - generic:
+                        - generic: DRYNESS & COMFORT
+                  - generic "4.8 out of 5 stars rating" [ref=e219]:
+                    - generic [ref=e220]:
+                      - img [ref=e221]:
+                        - generic [ref=e222]:
+                          - img [ref=e223]
+                          - img [ref=e225]
+                          - img [ref=e227]
+                          - img [ref=e229]
+                          - img [ref=e231]
+                        - generic [ref=e233]:
+                          - img [ref=e234]
+                          - img [ref=e236]
+                          - img [ref=e238]
+                          - img [ref=e240]
+                          - img [ref=e242]
+                      - generic [ref=e244]: "4.8"
+                    - generic [ref=e245]: 4.8/5
+              - generic [ref=e247]:
+                - heading "Pampers® AMORE™ Diapers" [level=3] [ref=e248]
+                - generic [ref=e249]:
+                  - list [ref=e250]:
+                    - listitem [ref=e251]:
+                      - generic:
+                        - generic: DIAPERS
+                    - listitem [ref=e252]:
+                      - generic:
+                        - generic: HYPOALLERGENIC
+                  - generic "4.8 out of 5 stars rating" [ref=e253]:
+                    - generic [ref=e254]:
+                      - img [ref=e255]:
+                        - generic [ref=e256]:
+                          - img [ref=e257]
+                          - img [ref=e259]
+                          - img [ref=e261]
+                          - img [ref=e263]
+                          - img [ref=e265]
+                        - generic [ref=e267]:
+                          - img [ref=e268]
+                          - img [ref=e270]
+                          - img [ref=e272]
+                          - img [ref=e274]
+                          - img [ref=e276]
+                      - generic [ref=e278]: "4.8"
+                    - generic [ref=e279]: 4.8/5
+              - generic [ref=e281]:
+                - heading "Pampers® Zzz" [level=3] [ref=e282]
+                - generic [ref=e283]:
+                  - list [ref=e284]:
+                    - listitem [ref=e285]:
+                      - generic:
+                        - generic: DIAPERS
+                    - listitem [ref=e286]:
+                      - generic:
+                        - generic: MORE ABSORBENT
+                  - generic "3.7 out of 5 stars rating" [ref=e287]:
+                    - generic [ref=e288]:
+                      - img [ref=e289]:
+                        - generic [ref=e290]:
+                          - img [ref=e291]
+                          - img [ref=e293]
+                          - img [ref=e295]
+                          - img [ref=e297]
+                          - img [ref=e299]
+                        - generic [ref=e301]:
+                          - img [ref=e302]
+                          - img [ref=e304]
+                          - img [ref=e306]
+                          - img [ref=e308]
+                          - img [ref=e310]
+                      - generic [ref=e312]: "3.7"
+                    - generic [ref=e313]: 3.7/5
+              - generic [ref=e315]:
+                - heading "Pampers® Pure" [level=3] [ref=e316]
+                - generic [ref=e317]:
+                  - list [ref=e318]:
+                    - listitem [ref=e319]:
+                      - generic:
+                        - generic: DIAPERS
+                    - listitem [ref=e320]:
+                      - generic:
+                        - generic: HYPOALLERGENIC
+                  - generic "4.7 out of 5 stars rating" [ref=e321]:
+                    - generic [ref=e322]:
+                      - img [ref=e323]:
+                        - generic [ref=e324]:
+                          - img [ref=e325]
+                          - img [ref=e327]
+                          - img [ref=e329]
+                          - img [ref=e331]
+                          - img [ref=e333]
+                        - generic [ref=e335]:
+                          - img [ref=e336]
+                          - img [ref=e338]
+                          - img [ref=e340]
+                          - img [ref=e342]
+                          - img [ref=e344]
+                      - generic [ref=e346]: "4.7"
+                    - generic [ref=e347]: 4.7/5
+              - generic [ref=e349]:
+                - heading "Pampers® Baby-Dry™" [level=3] [ref=e350]
+                - generic [ref=e351]:
+                  - list [ref=e352]:
+                    - listitem [ref=e353]:
+                      - generic:
+                        - generic: DIAPERS
+                    - listitem [ref=e354]:
+                      - generic:
+                        - generic: HYPOALLERGENIC
+                  - generic "4.5 out of 5 stars rating" [ref=e355]:
+                    - generic [ref=e356]:
+                      - img [ref=e357]:
+                        - generic [ref=e358]:
+                          - img [ref=e359]
+                          - img [ref=e361]
+                          - img [ref=e363]
+                          - img [ref=e365]
+                          - img [ref=e367]
+                        - generic [ref=e369]:
+                          - img [ref=e370]
+                          - img [ref=e372]
+                          - img [ref=e374]
+                          - img [ref=e376]
+                          - img [ref=e378]
+                      - generic [ref=e380]: "4.5"
+                    - generic [ref=e381]: 4.5/5
+              - generic [ref=e383]:
+                - heading "Pampers® Swaddlers™" [level=3] [ref=e384]
+                - generic [ref=e385]:
+                  - list [ref=e386]:
+                    - listitem [ref=e387]:
+                      - generic:
+                        - generic: DIAPERS
+                    - listitem [ref=e388]:
+                      - generic:
+                        - generic: DRYNESS & COMFORT
+                  - generic "4.8 out of 5 stars rating" [ref=e389]:
+                    - generic [ref=e390]:
+                      - img [ref=e391]:
+                        - generic [ref=e392]:
+                          - img [ref=e393]
+                          - img [ref=e395]
+                          - img [ref=e397]
+                          - img [ref=e399]
+                          - img [ref=e401]
+                        - generic [ref=e403]:
+                          - img [ref=e404]
+                          - img [ref=e406]
+                          - img [ref=e408]
+                          - img [ref=e410]
+                          - img [ref=e412]
+                      - generic [ref=e414]: "4.8"
+                    - generic [ref=e415]: 4.8/5
+              - generic [ref=e417]:
+                - heading "Pampers® AMORE™ Diapers" [level=3] [ref=e418]
+                - generic [ref=e419]:
+                  - list [ref=e420]:
+                    - listitem [ref=e421]:
+                      - generic:
+                        - generic: DIAPERS
+                    - listitem [ref=e422]:
+                      - generic:
+                        - generic: HYPOALLERGENIC
+                  - generic "4.8 out of 5 stars rating" [ref=e423]:
+                    - generic [ref=e424]:
+                      - img [ref=e425]:
+                        - generic [ref=e426]:
+                          - img [ref=e427]
+                          - img [ref=e429]
+                          - img [ref=e431]
+                          - img [ref=e433]
+                          - img [ref=e435]
+                        - generic [ref=e437]:
+                          - img [ref=e438]
+                          - img [ref=e440]
+                          - img [ref=e442]
+                          - img [ref=e444]
+                          - img [ref=e446]
+                      - generic [ref=e448]: "4.8"
+                    - generic [ref=e449]: 4.8/5
+              - generic [ref=e451]:
+                - heading "Pampers® Zzz" [level=3] [ref=e452]
+                - generic [ref=e453]:
+                  - list [ref=e454]:
+                    - listitem [ref=e455]:
+                      - generic:
+                        - generic: DIAPERS
+                    - listitem [ref=e456]:
+                      - generic:
+                        - generic: MORE ABSORBENT
+                  - generic "3.7 out of 5 stars rating" [ref=e457]:
+                    - generic [ref=e458]:
+                      - img [ref=e459]:
+                        - generic [ref=e460]:
+                          - img [ref=e461]
+                          - img [ref=e463]
+                          - img [ref=e465]
+                          - img [ref=e467]
+                          - img [ref=e469]
+                        - generic [ref=e471]:
+                          - img [ref=e472]
+                          - img [ref=e474]
+                          - img [ref=e476]
+                          - img [ref=e478]
+                          - img [ref=e480]
+                      - generic [ref=e482]: "3.7"
+                    - generic [ref=e483]: 3.7/5
+              - generic [ref=e485]:
+                - heading "Pampers® Pure" [level=3] [ref=e486]
+                - generic [ref=e487]:
+                  - list [ref=e488]:
+                    - listitem [ref=e489]:
+                      - generic:
+                        - generic: DIAPERS
+                    - listitem [ref=e490]:
+                      - generic:
+                        - generic: HYPOALLERGENIC
+                  - generic "4.7 out of 5 stars rating" [ref=e491]:
+                    - generic [ref=e492]:
+                      - img [ref=e493]:
+                        - generic [ref=e494]:
+                          - img [ref=e495]
+                          - img [ref=e497]
+                          - img [ref=e499]
+                          - img [ref=e501]
+                          - img [ref=e503]
+                        - generic [ref=e505]:
+                          - img [ref=e506]
+                          - img [ref=e508]
+                          - img [ref=e510]
+                          - img [ref=e512]
+                          - img [ref=e514]
+                      - generic [ref=e516]: "4.7"
+                    - generic [ref=e517]: 4.7/5
+              - generic [ref=e519]:
+                - heading "Pampers® Baby-Dry™" [level=3] [ref=e520]
+                - generic [ref=e521]:
+                  - list [ref=e522]:
+                    - listitem [ref=e523]:
+                      - generic:
+                        - generic: DIAPERS
+                    - listitem [ref=e524]:
+                      - generic:
+                        - generic: HYPOALLERGENIC
+                  - generic "4.5 out of 5 stars rating" [ref=e525]:
+                    - generic [ref=e526]:
+                      - img [ref=e527]:
+                        - generic [ref=e528]:
+                          - img [ref=e529]
+                          - img [ref=e531]
+                          - img [ref=e533]
+                          - img [ref=e535]
+                          - img [ref=e537]
+                        - generic [ref=e539]:
+                          - img [ref=e540]
+                          - img [ref=e542]
+                          - img [ref=e544]
+                          - img [ref=e546]
+                          - img [ref=e548]
+                      - generic [ref=e550]: "4.5"
+                    - generic [ref=e551]: 4.5/5
+            - generic [ref=e552]:
+              - generic [ref=e553]:
+                - group "8 / 10" [ref=e1577]:
+                  - 'img "Pampers® Zzz FROM THE #1 PEDIATRICIAN recommended brand* up to 100% LEAKPROOF nighttime protection" [ref=e569]'
+                - group "9 / 10" [ref=e1578]:
+                  - 'img "Pampers® Pure FROM THE #1 PEDIATRICIAN recommended brand up to 100% LEAKPROOF LUXESOFT SKINCARE Vitamin-infused liner" [ref=e571]'
+                - group "10 / 10" [ref=e1579]:
+                  - img "Pack of Pampers® Baby-Dry™ - ULTRA CUSHIONY, up to 100% LEAKPROOF" [ref=e573]
+                - group "1 / 10" [ref=e1580]:
+                  - img "Pampers® Swaddlers™ Box - Our best dryness & comfort ever" [ref=e555]
+                - group "2 / 10" [ref=e1581]:
+                  - img "A box of Pampers Amore diapers" [ref=e557]
+                - group "3 / 10" [ref=e1582]:
+                  - 'img "Pampers® Zzz FROM THE #1 PEDIATRICIAN recommended brand* up to 100% LEAKPROOF nighttime protection" [ref=e559]'
+                - group "4 / 10" [ref=e1583]:
+                  - 'img "Pampers® Pure FROM THE #1 PEDIATRICIAN recommended brand up to 100% LEAKPROOF LUXESOFT SKINCARE Vitamin-infused liner" [ref=e561]'
+                - group "5 / 10" [ref=e1584]:
+                  - img "Pack of Pampers® Baby-Dry™ - ULTRA CUSHIONY, up to 100% LEAKPROOF" [ref=e563]
+                - group "6 / 10" [ref=e1585]:
+                  - img "Pampers® Swaddlers™ Box - Our best dryness & comfort ever" [ref=e565]
+                - group "7 / 10" [ref=e1586]:
+                  - img "A box of Pampers Amore diapers" [ref=e567]
+              - button "Go to previous slide" [ref=e574] [cursor=pointer]:
+                - img [ref=e575]
+              - button "Go to next slide" [ref=e577] [cursor=pointer]:
+                - img [ref=e578]
+            - link "Learn more about Pampers® Swaddlers™" [ref=e580] [cursor=pointer]:
+              - /url: /products/pampers-swaddlers-diapers
+              - text: Learn more
+          - generic [ref=e1050]:
+            - paragraph [ref=e1051]: Not sure what baby needs?
+            - link "Not sure what baby needs, Find My Perfect Diaper" [ref=e1052] [cursor=pointer]:
+              - /url: https://www.pampers.com/en-us/quizzes/find-the-perfect-diaper
+              - text: Find My Perfect Diaper
+              - img [ref=e1054]
+        - generic [ref=e1058]:
+          - generic [ref=e1060]:
+            - generic [ref=e1061]: Why Pampers?
+            - heading "Care is Our Legacy" [level=2] [ref=e1062]
+            - paragraph [ref=e1063]: Chosen by millions for 60+ years, we are committed to keeping your baby dry, comfortable & protected.
+          - generic [ref=e1064]:
+            - generic [ref=e1065]:
+              - img "Icon showing Pampers products are crafter with science and go through rigorous testing" [ref=e1066]
+              - generic [ref=e1067]:
+                - heading "Trusted Protection" [level=3] [ref=e1068]
+                - paragraph [ref=e1069]: Going beyond industry standards to ensure the best for your baby
+            - generic [ref=e1070]:
+              - img "Hand holding Pampers preemie diaper" [ref=e1071]
+              - generic [ref=e1072]:
+                - heading "#1 Choice of NICU Professionals" [level=3] [ref=e1073]
+                - paragraph [ref=e1074]: Thoughtfully made to protect even the most delicate skin
+            - generic [ref=e1075]:
+              - img "Skin Health Alliance certification showing Pampers are dermatologically accredited" [ref=e1076]
+              - generic [ref=e1077]:
+                - heading "Certified by Experts" [level=3] [ref=e1078]
+                - paragraph [ref=e1079]: Externally Accredited & Dermatologically-Approved
+          - img "Pampers heart logo" [ref=e1080]
+        - generic [ref=e1083]:
+          - generic [ref=e1084]:
+            - generic [ref=e1085]:
+              - generic [ref=e1086]: What milestone is your little one discovering?
+              - heading "Pampers for Every Step of the Journey" [level=2] [ref=e1087]
+            - link "Find your match" [ref=e1088] [cursor=pointer]:
+              - /url: https://www.pampers.com/en-us/quizzes/find-the-perfect-diaper
+          - generic [ref=e1089]:
+            - link "Newborn See more" [ref=e1090] [cursor=pointer]:
+              - /url: /products/newborn-products
+              - generic [ref=e1091]: Newborn
+              - generic [ref=e1092]:
+                - img [ref=e1093]
+                - generic: See more
+            - link "Better Sleep See more" [ref=e1095] [cursor=pointer]:
+              - /url: /products/sleep-diapers
+              - generic [ref=e1096]: Better Sleep
+              - generic [ref=e1097]:
+                - img [ref=e1098]
+                - generic: See more
+            - link "Crawling See more" [ref=e1100] [cursor=pointer]:
+              - /url: /products/best-for-crawling-babies
+              - generic [ref=e1101]: Crawling
+              - generic [ref=e1102]:
+                - img [ref=e1103]
+                - generic: See more
+            - link "Walking See more" [ref=e1105] [cursor=pointer]:
+              - /url: /products/best-for-walking-babies
+              - generic [ref=e1106]: Walking
+              - generic [ref=e1107]:
+                - img [ref=e1108]
+                - generic: See more
+            - link "Potty Training See more" [ref=e1110] [cursor=pointer]:
+              - /url: /products/potty-training-pants
+              - generic [ref=e1111]: Potty Training
+              - generic [ref=e1112]:
+                - img [ref=e1113]
+                - generic: See more
+            - link "Best of Pampers See more" [ref=e1115] [cursor=pointer]:
+              - /url: /products/bestsellers
+              - generic [ref=e1116]: Best of Pampers
+              - generic [ref=e1117]:
+                - img [ref=e1118]
+                - generic: See more
+        - generic [ref=e1123]:
+          - generic [ref=e1125]:
+            - generic [ref=e1126]: Save on Pampers
+            - heading "Discover Our Rewards Program" [level=2] [ref=e1127]
+          - generic [ref=e1128]:
+            - img "Hand holding a phone showing the Pampers rewards app homescreen" [ref=e1137]
+            - generic [ref=e1141]:
+              - img "Pampers Rewards logo" [ref=e1142]
+              - heading "Start saving now with Pampers!" [level=3] [ref=e1143]
+              - paragraph [ref=e1146]: Get $10 off for every 10 diaper scans and earn extra bonuses when reaching new milestones. Most boxes have 2 scans, so you'll be earning rewards in no time!
+              - link "Download the Pampers Rewards App" [ref=e1147] [cursor=pointer]:
+                - /url: https://app.adjust.com/ysjv7c?campaign=Homepage&adgroup=Banner_rewards_homepage&creative=Download_app_Sep25&fallback=https%3A%2F%2Fwww.pampers.com%2Fen-us%2Fapp-qr-code&web_traffic_source=direct
+                - text: Download app
+        - generic [ref=e1150]:
+          - heading "#1 Pediatrician Recommended Brand" [level=2] [ref=e1153]:
+            - text: "#1 Pediatrician Recommended Brand"
+            - img [ref=e1154]
+          - generic [ref=e1155]:
+            - generic [ref=e1156] [cursor=pointer]:
+              - paragraph [ref=e1157]: Dr. Charlotte Wool
+              - paragraph [ref=e1158]: York, PA
+            - generic [ref=e1160] [cursor=pointer]:
+              - paragraph [ref=e1161]: Dr. Stephen DeMeo
+              - paragraph [ref=e1162]: Raleigh, NC
+            - generic [ref=e1164] [cursor=pointer]:
+              - paragraph [ref=e1165]: Kati Knudsen
+              - paragraph [ref=e1166]: Portland, OR
+            - generic [ref=e1168] [cursor=pointer]:
+              - paragraph [ref=e1169]: Dr. Christopher B. Peltier
+              - paragraph [ref=e1170]: Cincinnati, OH
+          - generic [ref=e1174]:
+            - generic [ref=e1176]:
+              - generic [ref=e1177]:
+                - generic "I’m a nurse, scholar, and professor (PhD, RN, FAAN) with expertise in maternal-child research and educational strategies" [ref=e1178]
+                - button "Pause video - Dr. Charlotte Wool" [ref=e1179] [cursor=pointer]:
+                  - img [ref=e1180]
+                - button "Unmute video - Dr. Charlotte Wool" [ref=e1182] [cursor=pointer]:
+                  - img [ref=e1183]
+              - generic:
+                - paragraph: I’m a nurse, scholar, and professor (PhD, RN, FAAN) with expertise in maternal-child research and educational strategies
+            - generic [ref=e1187]:
+              - generic [ref=e1188]:
+                - generic "I’m a Neonatologist (DO, MEd) specializing in the care of critically ill newborns and developing new teaching methods for future medical professionals" [ref=e1189] [cursor=pointer]
+                - button "Play video - Dr. Stephen DeMeo" [disabled] [ref=e1190] [cursor=pointer]:
+                  - img [ref=e1191]
+              - generic:
+                - paragraph: I’m a Neonatologist (DO, MEd) specializing in the care of critically ill newborns and developing new teaching methods for future medical professionals
+            - generic [ref=e1194]:
+              - generic [ref=e1195]:
+                - generic "I’ve spent 25 years specializing in neonatal and pediatric physical therapy" [ref=e1196] [cursor=pointer]
+                - button "Play video - Kati Knudsen" [disabled] [ref=e1197] [cursor=pointer]:
+                  - img [ref=e1198]
+              - generic:
+                - paragraph: I’ve spent 25 years specializing in neonatal and pediatric physical therapy
+            - generic [ref=e1201]:
+              - generic [ref=e1202]:
+                - generic "I’m a pediatrics and medical education expert (MD, FAAP) and the President of the Ohio Chapter of the American Academy of Pediatrics" [ref=e1203] [cursor=pointer]
+                - button "Play video - Dr. Christopher B. Peltier" [disabled] [ref=e1204] [cursor=pointer]:
+                  - img [ref=e1205]
+              - generic:
+                - paragraph: I’m a pediatrics and medical education expert (MD, FAAP) and the President of the Ohio Chapter of the American Academy of Pediatrics
+        - generic [ref=e1211]:
+          - img "Baby smiling on bed get a diaper change, wearing Pampers Swaddlers. Mom’s hand showing the stretchy sides" [ref=e1215]
+          - generic [ref=e1218]:
+            - img "Care & Comfort" [ref=e1220]
+            - heading "Behind Every Baby As They Size Up" [level=2] [ref=e1221]
+            - generic [ref=e1222]: Find the right fit to help avoid leaks
+            - link "Learn more" [ref=e1224] [cursor=pointer]:
+              - /url: /en-us/baby/diapering/article/diaper-size-and-weight-chart
+        - generic [ref=e1227]:
+          - generic [ref=e1228]:
+            - heading "Expert Advice for Parents" [level=2] [ref=e1230]
+            - link "See more articles" [ref=e1231] [cursor=pointer]:
+              - /url: https://www.pampers.com/en-us/baby
+          - generic [ref=e1232]:
+            - generic [ref=e1233]:
+              - generic [ref=e1235]:
+                - link [ref=e1239] [cursor=pointer]:
+                  - /url: /toddler/sleep/article/understanding-toddler-sleep
+                  - img [ref=e1241]
+                  - generic [ref=e1242]:
+                    - generic [ref=e1243]:
+                      - generic [ref=e1244]:
+                        - generic:
+                          - generic: Tips
+                      - generic [ref=e1245]: 11 min read
+                    - heading [level=3] [ref=e1246]: How Much Sleep Does a Toddler Need?
+                    - paragraph [ref=e1247]: By Mandy Treeby | Co-founder of the Smart Sleep Coach by Pampers™
+                    - paragraph [ref=e1248]: Discover everything you need to know about toddler sleep, including how to create a sleep routine and what to do about nightmares, teeth grinding, and more!
+                    - generic [ref=e1249]: Read more
+                - link [ref=e1253] [cursor=pointer]:
+                  - /url: /baby/diapering/article/best-diapers-for-nighttime
+                  - img [ref=e1255]
+                  - generic [ref=e1256]:
+                    - generic [ref=e1257]:
+                      - generic [ref=e1258]:
+                        - generic:
+                          - generic: Product Deepdive
+                      - generic [ref=e1259]: 8 min read
+                    - heading [level=3] [ref=e1260]: Best Overnight Diapers for Your Baby
+                    - paragraph [ref=e1261]: Discover the benefits of nighttime diapers for your baby, such as Pampers Swaddlers Overnights, for a dry and comfortable sleep.
+                    - generic [ref=e1262]: Read more
+                - link [ref=e1266] [cursor=pointer]:
+                  - /url: /baby/diapering/article/how-often-to-change-diaper
+                  - img [ref=e1268]
+                  - generic [ref=e1269]:
+                    - generic [ref=e1270]:
+                      - generic [ref=e1271]:
+                        - generic:
+                          - generic: Diapering Challenges
+                      - generic [ref=e1272]: 8 min read
+                    - heading [level=3] [ref=e1273]: "How Often to Change a Newborn's Diaper: What to Know"
+                    - paragraph [ref=e1274]: By Christopher B. Peltier
+                    - paragraph [ref=e1275]: Learn how often to change your newborn’s diaper, when to change at night, and whether to change before or after feedings—plus tips to keep baby comfy.
+                    - generic [ref=e1276]: Read more
+                - link [ref=e1280] [cursor=pointer]:
+                  - /url: /baby/diapering/article/diapering-challenges-tips
+                  - img [ref=e1282]
+                  - generic [ref=e1283]:
+                    - generic [ref=e1284]:
+                      - generic [ref=e1285]:
+                        - generic:
+                          - generic: Diapering
+                      - generic [ref=e1286]: 6 min read
+                    - heading [level=3] [ref=e1287]: Diapering Made Easy—Quick Solutions for Everyday Challenges
+                    - paragraph [ref=e1288]: Looking for some diapering tips for those everyday challenges? From blowouts to wriggly babies, we answer your diaper-changing questions.
+                    - generic [ref=e1289]: Read more
+                - 'link "An adult’s hands gently fastening a clean diaper on a lying baby during a diaper change, showing proper placement and technique Diapering Challenges 8 min read How to Change a Diaper: Your Step-by-Step Guide By Christopher B. Peltier Read our step-by-step guide on how to change a diaper to learn what you need and different techniques for newborn boys or girls and toddlers. Read more" [ref=e1293] [cursor=pointer]':
+                  - /url: /baby/diapering/article/how-to-change-a-diaper
+                  - img "An adult’s hands gently fastening a clean diaper on a lying baby during a diaper change, showing proper placement and technique" [ref=e1295]
+                  - generic [ref=e1296]:
+                    - generic [ref=e1297]:
+                      - generic [ref=e1298]:
+                        - generic:
+                          - generic: Diapering Challenges
+                      - generic [ref=e1299]: 8 min read
+                    - 'heading "How to Change a Diaper: Your Step-by-Step Guide" [level=3] [ref=e1300]'
+                    - paragraph [ref=e1301]: By Christopher B. Peltier
+                    - paragraph [ref=e1302]: Read our step-by-step guide on how to change a diaper to learn what you need and different techniques for newborn boys or girls and toddlers.
+                    - generic [ref=e1303]: Read more
+                - 'link "A caregiver gently fastens a baby’s diaper Skin & Diaper rash 7 min read Choosing Comfort: Pampers Best Hypoallergenic Diapers for Sensitive Skin By Christopher B. Peltier Find the best diapers for sensitive skin with Pampers. Hypoallergenic, gentle, and designed to keep your baby dry and comfortable all day. Read more" [ref=e1307] [cursor=pointer]':
+                  - /url: /baby/diapering/article/best-diapers-for-sensitive-skin
+                  - img "A caregiver gently fastens a baby’s diaper" [ref=e1309]
+                  - generic [ref=e1310]:
+                    - generic [ref=e1311]:
+                      - generic [ref=e1312]:
+                        - generic:
+                          - generic: Skin & Diaper rash
+                      - generic [ref=e1313]: 7 min read
+                    - 'heading "Choosing Comfort: Pampers Best Hypoallergenic Diapers for Sensitive Skin" [level=3] [ref=e1314]'
+                    - paragraph [ref=e1315]: By Christopher B. Peltier
+                    - paragraph [ref=e1316]: Find the best diapers for sensitive skin with Pampers. Hypoallergenic, gentle, and designed to keep your baby dry and comfortable all day.
+                    - generic [ref=e1317]: Read more
+                - link "Toddler Sleep and Bedtime Hours Tips 11 min read How Much Sleep Does a Toddler Need? By Mandy Treeby | Co-founder of the Smart Sleep Coach by Pampers™ Discover everything you need to know about toddler sleep, including how to create a sleep routine and what to do about nightmares, teeth grinding, and more! Read more" [ref=e1321] [cursor=pointer]:
+                  - /url: /toddler/sleep/article/understanding-toddler-sleep
+                  - img "Toddler Sleep and Bedtime Hours" [ref=e1323]
+                  - generic [ref=e1324]:
+                    - generic [ref=e1325]:
+                      - generic [ref=e1326]:
+                        - generic:
+                          - generic: Tips
+                      - generic [ref=e1327]: 11 min read
+                    - heading "How Much Sleep Does a Toddler Need?" [level=3] [ref=e1328]
+                    - paragraph [ref=e1329]: By Mandy Treeby | Co-founder of the Smart Sleep Coach by Pampers™
+                    - paragraph [ref=e1330]: Discover everything you need to know about toddler sleep, including how to create a sleep routine and what to do about nightmares, teeth grinding, and more!
+                    - generic [ref=e1331]: Read more
+                - link "Baby sleeping quietly in a crib Product Deepdive 8 min read Best Overnight Diapers for Your Baby Discover the benefits of nighttime diapers for your baby, such as Pampers Swaddlers Overnights, for a dry and comfortable sleep. Read more" [ref=e1335] [cursor=pointer]:
+                  - /url: /baby/diapering/article/best-diapers-for-nighttime
+                  - img "Baby sleeping quietly in a crib" [ref=e1337]
+                  - generic [ref=e1338]:
+                    - generic [ref=e1339]:
+                      - generic [ref=e1340]:
+                        - generic:
+                          - generic: Product Deepdive
+                      - generic [ref=e1341]: 8 min read
+                    - heading "Best Overnight Diapers for Your Baby" [level=3] [ref=e1342]
+                    - paragraph [ref=e1343]: Discover the benefits of nighttime diapers for your baby, such as Pampers Swaddlers Overnights, for a dry and comfortable sleep.
+                    - generic [ref=e1344]: Read more
+                - link [ref=e1348] [cursor=pointer]:
+                  - /url: /baby/diapering/article/how-often-to-change-diaper
+                  - img [ref=e1350]
+                  - generic [ref=e1351]:
+                    - generic [ref=e1352]:
+                      - generic [ref=e1353]:
+                        - generic:
+                          - generic: Diapering Challenges
+                      - generic [ref=e1354]: 8 min read
+                    - heading [level=3] [ref=e1355]: "How Often to Change a Newborn's Diaper: What to Know"
+                    - paragraph [ref=e1356]: By Christopher B. Peltier
+                    - paragraph [ref=e1357]: Learn how often to change your newborn’s diaper, when to change at night, and whether to change before or after feedings—plus tips to keep baby comfy.
+                    - generic [ref=e1358]: Read more
+                - link [ref=e1362] [cursor=pointer]:
+                  - /url: /baby/diapering/article/diapering-challenges-tips
+                  - img [ref=e1364]
+                  - generic [ref=e1365]:
+                    - generic [ref=e1366]:
+                      - generic [ref=e1367]:
+                        - generic:
+                          - generic: Diapering
+                      - generic [ref=e1368]: 6 min read
+                    - heading [level=3] [ref=e1369]: Diapering Made Easy—Quick Solutions for Everyday Challenges
+                    - paragraph [ref=e1370]: Looking for some diapering tips for those everyday challenges? From blowouts to wriggly babies, we answer your diaper-changing questions.
+                    - generic [ref=e1371]: Read more
+                - link [ref=e1375] [cursor=pointer]:
+                  - /url: /baby/diapering/article/how-to-change-a-diaper
+                  - img [ref=e1377]
+                  - generic [ref=e1378]:
+                    - generic [ref=e1379]:
+                      - generic [ref=e1380]:
+                        - generic:
+                          - generic: Diapering Challenges
+                      - generic [ref=e1381]: 8 min read
+                    - heading [level=3] [ref=e1382]: "How to Change a Diaper: Your Step-by-Step Guide"
+                    - paragraph [ref=e1383]: By Christopher B. Peltier
+                    - paragraph [ref=e1384]: Read our step-by-step guide on how to change a diaper to learn what you need and different techniques for newborn boys or girls and toddlers.
+                    - generic [ref=e1385]: Read more
+                - link [ref=e1389] [cursor=pointer]:
+                  - /url: /baby/diapering/article/best-diapers-for-sensitive-skin
+                  - img [ref=e1391]
+                  - generic [ref=e1392]:
+                    - generic [ref=e1393]:
+                      - generic [ref=e1394]:
+                        - generic:
+                          - generic: Skin & Diaper rash
+                      - generic [ref=e1395]: 7 min read
+                    - heading [level=3] [ref=e1396]: "Choosing Comfort: Pampers Best Hypoallergenic Diapers for Sensitive Skin"
+                    - paragraph [ref=e1397]: By Christopher B. Peltier
+                    - paragraph [ref=e1398]: Find the best diapers for sensitive skin with Pampers. Hypoallergenic, gentle, and designed to keep your baby dry and comfortable all day.
+                    - generic [ref=e1399]: Read more
+                - link [ref=e1403] [cursor=pointer]:
+                  - /url: /toddler/sleep/article/understanding-toddler-sleep
+                  - img [ref=e1405]
+                  - generic [ref=e1406]:
+                    - generic [ref=e1407]:
+                      - generic [ref=e1408]:
+                        - generic:
+                          - generic: Tips
+                      - generic [ref=e1409]: 11 min read
+                    - heading [level=3] [ref=e1410]: How Much Sleep Does a Toddler Need?
+                    - paragraph [ref=e1411]: By Mandy Treeby | Co-founder of the Smart Sleep Coach by Pampers™
+                    - paragraph [ref=e1412]: Discover everything you need to know about toddler sleep, including how to create a sleep routine and what to do about nightmares, teeth grinding, and more!
+                    - generic [ref=e1413]: Read more
+                - link [ref=e1417] [cursor=pointer]:
+                  - /url: /baby/diapering/article/best-diapers-for-nighttime
+                  - img [ref=e1419]
+                  - generic [ref=e1420]:
+                    - generic [ref=e1421]:
+                      - generic [ref=e1422]:
+                        - generic:
+                          - generic: Product Deepdive
+                      - generic [ref=e1423]: 8 min read
+                    - heading [level=3] [ref=e1424]: Best Overnight Diapers for Your Baby
+                    - paragraph [ref=e1425]: Discover the benefits of nighttime diapers for your baby, such as Pampers Swaddlers Overnights, for a dry and comfortable sleep.
+                    - generic [ref=e1426]: Read more
+                - link [ref=e1430] [cursor=pointer]:
+                  - /url: /baby/diapering/article/how-often-to-change-diaper
+                  - img [ref=e1432]
+                  - generic [ref=e1433]:
+                    - generic [ref=e1434]:
+                      - generic [ref=e1435]:
+                        - generic:
+                          - generic: Diapering Challenges
+                      - generic [ref=e1436]: 8 min read
+                    - heading [level=3] [ref=e1437]: "How Often to Change a Newborn's Diaper: What to Know"
+                    - paragraph [ref=e1438]: By Christopher B. Peltier
+                    - paragraph [ref=e1439]: Learn how often to change your newborn’s diaper, when to change at night, and whether to change before or after feedings—plus tips to keep baby comfy.
+                    - generic [ref=e1440]: Read more
+                - link [ref=e1444] [cursor=pointer]:
+                  - /url: /baby/diapering/article/diapering-challenges-tips
+                  - img [ref=e1446]
+                  - generic [ref=e1447]:
+                    - generic [ref=e1448]:
+                      - generic [ref=e1449]:
+                        - generic:
+                          - generic: Diapering
+                      - generic [ref=e1450]: 6 min read
+                    - heading [level=3] [ref=e1451]: Diapering Made Easy—Quick Solutions for Everyday Challenges
+                    - paragraph [ref=e1452]: Looking for some diapering tips for those everyday challenges? From blowouts to wriggly babies, we answer your diaper-changing questions.
+                    - generic [ref=e1453]: Read more
+              - tablist "Slide navigation" [ref=e1454]:
+                - tab "Go to slide 1 of 6" [selected] [ref=e1456] [cursor=pointer]: •
+                - tab "Go to slide 2 of 6" [ref=e1458] [cursor=pointer]: •
+                - tab "Go to slide 3 of 6" [ref=e1460] [cursor=pointer]: •
+                - tab "Go to slide 4 of 6" [ref=e1462] [cursor=pointer]: •
+                - tab "Go to slide 5 of 6" [ref=e1464] [cursor=pointer]: •
+                - tab "Go to slide 6 of 6" [ref=e1466] [cursor=pointer]: •
+            - generic:
+              - button "Go to previous slide" [ref=e1467] [cursor=pointer]:
+                - img [ref=e1469]
+              - button "Go to next slide" [ref=e1471] [cursor=pointer]:
+                - img [ref=e1473]
+    - contentinfo [ref=e1476]:
+      - generic [ref=e1477]:
+        - link "Pampers home page" [ref=e1478] [cursor=pointer]:
+          - /url: https://www.pampers.com/en-us
+          - img "Pampers home page" [ref=e1479]
+        - generic [ref=e1480]:
+          - paragraph [ref=e1481]: Trusted for decades, Pampers supports families through every milestone with care, expertise, and a legacy of comfort that spans generations.
+          - generic [ref=e1482]:
+            - textbox "Your email address" [ref=e1484]
+            - button "Join the club" [ref=e1485] [cursor=pointer]
+        - generic [ref=e1486]:
+          - generic [ref=e1487]: Follow us on
+          - list [ref=e1488]:
+            - listitem [ref=e1489]:
+              - link "Instagram" [ref=e1490] [cursor=pointer]:
+                - /url: https://www.instagram.com/pampersus/
+                - img "Instagram" [ref=e1491]
+            - listitem [ref=e1492]:
+              - link "Tiktok" [ref=e1493] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@pampers
+                - img "Tiktok" [ref=e1494]
+            - listitem [ref=e1495]:
+              - link "Twitter" [ref=e1496] [cursor=pointer]:
+                - /url: https://x.com/pampers
+                - img "Twitter" [ref=e1497]
+            - listitem [ref=e1498]:
+              - link "Facebook" [ref=e1499] [cursor=pointer]:
+                - /url: https://www.facebook.com/Pampers
+                - img "Facebook" [ref=e1500]
+            - listitem [ref=e1501]:
+              - link "Youtube" [ref=e1502] [cursor=pointer]:
+                - /url: https://www.youtube.com/user/Pampers
+                - img "Youtube" [ref=e1503]
+            - listitem [ref=e1504]:
+              - link "Pinterest" [ref=e1505] [cursor=pointer]:
+                - /url: https://www.pinterest.com/Pampers/
+                - img "Pinterest" [ref=e1506]
+        - generic [ref=e1508]:
+          - navigation "Pampers" [ref=e1509]:
+            - generic [ref=e1510]: Pampers
+            - list [ref=e1511]:
+              - listitem [ref=e1512]:
+                - link "Diapers" [ref=e1513] [cursor=pointer]:
+                  - /url: /en-us/products/diapers
+              - listitem [ref=e1514]:
+                - link "Wipes" [ref=e1515] [cursor=pointer]:
+                  - /url: /en-us/products/wipes
+              - listitem [ref=e1516]:
+                - link "Smart Sleep Coaching" [ref=e1517] [cursor=pointer]:
+                  - /url: https://baby.pampers.com/en-us/baby-sleep-coach-app
+              - listitem [ref=e1518]:
+                - link "What is Pampers Rewards?" [ref=e1519] [cursor=pointer]:
+                  - /url: /en-us/rewards
+              - listitem [ref=e1520]:
+                - link "Join Pampers Rewards" [ref=e1521] [cursor=pointer]:
+                  - /url: /en-us/auth?flowname=register
+          - navigation "Contact" [ref=e1522]:
+            - generic [ref=e1523]: Contact
+            - list [ref=e1524]:
+              - listitem [ref=e1525]:
+                - link "Contact Us" [ref=e1526] [cursor=pointer]:
+                  - /url: https://support.pampers.com/hc/en-us
+              - listitem [ref=e1527]:
+                - link "Careers" [ref=e1528] [cursor=pointer]:
+                  - /url: https://www.pgcareers.com/?web_traffic_source=direct
+              - listitem [ref=e1529]:
+                - link "Editorial Guidelines and Contributors" [ref=e1530] [cursor=pointer]:
+                  - /url: /en-us/about-us/editorial-guidelines-and-contributors
+              - listitem [ref=e1531]:
+                - link "Terms and Conditions" [ref=e1532] [cursor=pointer]:
+                  - /url: https://www.pg.com/en_US/terms_conditions/index.shtml
+              - listitem [ref=e1533]:
+                - link "Privacy" [ref=e1534] [cursor=pointer]:
+                  - /url: https://privacypolicy.pg.com/en-US/#statePrivacyNotice
+              - listitem [ref=e1535]:
+                - link "Consumer Health Data Privacy Policy" [ref=e1536] [cursor=pointer]:
+                  - /url: https://privacypolicy.pg.com/CHD-en
+          - navigation "Privacy & Settings" [ref=e1537]:
+            - generic [ref=e1538]: Privacy & Settings
+            - list [ref=e1539]:
+              - listitem [ref=e1540]:
+                - link "Your privacy choices" [ref=e1541] [cursor=pointer]:
+                  - /url: https://preferencecenter.pg.com/en-us/
+              - listitem [ref=e1542]:
+                - link "Cookies" [ref=e1543] [cursor=pointer]:
+                  - /url: https://privacypolicy.pg.com/en/#cookies?web_traffic_source=direct
+              - listitem [ref=e1544]:
+                - link "Site Map" [ref=e1545] [cursor=pointer]:
+                  - /url: /en-us/sitemap
+              - listitem [ref=e1546]:
+                - link "PG Site" [ref=e1547] [cursor=pointer]:
+                  - /url: https://us.pg.com/
+              - listitem [ref=e1548]:
+                - link "Accredited Business" [ref=e1549] [cursor=pointer]:
+                  - /url: https://www.bbb.org/us/oh/cincinnati/profile/detergent/the-procter-gamble-company-0292-3036?web_traffic_source=direct
+              - listitem [ref=e1550]:
+                - generic [ref=e1551]:
+                  - text: Language
+                  - list [ref=e1552]:
+                    - listitem [ref=e1553]:
+                      - link "Language - English" [ref=e1554] [cursor=pointer]:
+                        - /url: "#"
+                        - text: English
+                      - text: "|"
+                    - listitem [ref=e1555]:
+                      - link "Language - Spanish" [ref=e1556] [cursor=pointer]:
+                        - /url: "https://www.pampers-es.com/es-us "
+                        - text: Spanish
+              - listitem [ref=e1557]:
+                - link "Change country/region" [ref=e1558] [cursor=pointer]:
+                  - /url: /en-us/country-selector
+              - listitem [ref=e1559]:
+                - link "Do Not Sell or Share My Personal Information / Opt-Out of Targeted Advertising" [ref=e1560] [cursor=pointer]:
+                  - /url: "#onetrust"
+              - listitem [ref=e1561]:
+                - 'link "Pampers does not sell your sensitive personal data. NOTICE: Other P&G brands may sell your sensitive personal data." [ref=e1562] [cursor=pointer]':
+                  - /url: https://us.pg.com/brands/
+        - generic [ref=e1563]:
+          - button "Extended Menu" [expanded] [active] [ref=e1565] [cursor=pointer]:
+            - img [ref=e1566]
+            - generic [ref=e1568]: Extended Menu
+          - generic "Extended Menu" [ref=e1593]:
+            - navigation "Pregnancy Topics" [ref=e1594]:
+              - generic [ref=e1595]: Pregnancy Topics
+              - list [ref=e1596]:
+                - listitem [ref=e1597]:
+                  - link "See All Pregnancy" [ref=e1598] [cursor=pointer]:
+                    - /url: /en-us/pregnancy
+                - listitem [ref=e1599]:
+                  - link "Pregnancy Symptoms" [ref=e1600] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/pregnancy-symptoms
+                - listitem [ref=e1601]:
+                  - link "Pregnancy Announcement" [ref=e1602] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/pregnancy-announcement
+                - listitem [ref=e1603]:
+                  - link "Prenatal health and wellness" [ref=e1604] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/prenatal-health-and-wellness
+                - listitem [ref=e1605]:
+                  - link "Baby Names" [ref=e1606] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/baby-names
+                - listitem [ref=e1607]:
+                  - link "Baby shower" [ref=e1608] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/baby-shower
+                - listitem [ref=e1609]:
+                  - link "Multiples" [ref=e1610] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/multiple-pregnancy
+                - listitem [ref=e1611]:
+                  - link "Giving Birth" [ref=e1612] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/giving-birth
+                - listitem [ref=e1613]:
+                  - link "Preparing for new Baby" [ref=e1614] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/preparing-for-your-new-baby
+            - navigation "Parenting Topics" [ref=e1615]:
+              - generic [ref=e1616]: Parenting Topics
+              - list [ref=e1617]:
+                - listitem [ref=e1618]:
+                  - link "All Baby Articles" [ref=e1619] [cursor=pointer]:
+                    - /url: /en-us/baby
+                - listitem [ref=e1620]:
+                  - link "Newborn" [ref=e1621] [cursor=pointer]:
+                    - /url: /en-us/baby/newborn
+                - listitem [ref=e1622]:
+                  - link "Baby Activities" [ref=e1623] [cursor=pointer]:
+                    - /url: /en-us/baby/activities
+                - listitem [ref=e1624]:
+                  - link "Baby Development" [ref=e1625] [cursor=pointer]:
+                    - /url: /en-us/baby/development
+                - listitem [ref=e1626]:
+                  - link "Baby Care" [ref=e1627] [cursor=pointer]:
+                    - /url: /en-us/baby/care
+                - listitem [ref=e1628]:
+                  - link "Baby Health" [ref=e1629] [cursor=pointer]:
+                    - /url: /en-us/baby/health
+                - listitem [ref=e1630]:
+                  - link "Baby Feeding" [ref=e1631] [cursor=pointer]:
+                    - /url: /en-us/baby/feeding
+                - listitem [ref=e1632]:
+                  - link "Baby Sleep" [ref=e1633] [cursor=pointer]:
+                    - /url: /en-us/baby/sleep
+                - listitem [ref=e1634]:
+                  - link "Diapering" [ref=e1635] [cursor=pointer]:
+                    - /url: /en-us/baby/diapering
+                - listitem [ref=e1636]:
+                  - link "Teething" [ref=e1637] [cursor=pointer]:
+                    - /url: /en-us/baby/teething
+                - listitem [ref=e1638]:
+                  - link "Parenting life" [ref=e1639] [cursor=pointer]:
+                    - /url: /en-us/baby/parenting-life
+            - navigation "Parenting Topics 2" [ref=e1640]:
+              - list [ref=e1642]:
+                - listitem [ref=e1643]:
+                  - link "All Toddler Articles" [ref=e1644] [cursor=pointer]:
+                    - /url: /en-us/toddler
+                - listitem [ref=e1645]:
+                  - link "Toddler Activities" [ref=e1646] [cursor=pointer]:
+                    - /url: /en-us/toddler/activities
+                - listitem [ref=e1647]:
+                  - link "Toddler Health" [ref=e1648] [cursor=pointer]:
+                    - /url: /en-us/toddler/health
+                - listitem [ref=e1649]:
+                  - link "Toddler Development" [ref=e1650] [cursor=pointer]:
+                    - /url: /en-us/toddler/development
+                - listitem [ref=e1651]:
+                  - link "Toddler Sleep" [ref=e1652] [cursor=pointer]:
+                    - /url: /en-us/toddler/sleep
+                - listitem [ref=e1653]:
+                  - link "Toddler Nutrition" [ref=e1654] [cursor=pointer]:
+                    - /url: /en-us/toddler/nutrition
+                - listitem [ref=e1655]:
+                  - link "Potty Training" [ref=e1656] [cursor=pointer]:
+                    - /url: /en-us/toddler/potty-training
+                - listitem [ref=e1657]:
+                  - link "Parenting Life" [ref=e1658] [cursor=pointer]:
+                    - /url: /en-us/toddler/parenting-life
+            - navigation "Tools" [ref=e1659]:
+              - generic [ref=e1660]: Tools
+              - list [ref=e1661]:
+                - listitem [ref=e1662]:
+                  - link "Baby Name Generator" [ref=e1663] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/baby-names/find-your-baby-name
+                - listitem [ref=e1664]:
+                  - link "Due Date Calculator" [ref=e1665] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/due-date-calculator
+                - listitem [ref=e1666]:
+                  - link "Hospital Bag Checklist" [ref=e1667] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/hospital-bag-checklist-tool
+                - listitem [ref=e1668]:
+                  - link "Online Birthing Classes" [ref=e1669] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/birthing-classes
+                - listitem [ref=e1670]:
+                  - link "Chinese Gender Predictor" [ref=e1671] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/chinese-gender-predictor
+                - listitem [ref=e1672]:
+                  - link "Pregnancy Calendar" [ref=e1673] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/pregnancy-calendar
+                - listitem [ref=e1674]:
+                  - link "Baby Birthday Facts" [ref=e1675] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/baby-birthday-facts
+                - listitem [ref=e1676]:
+                  - link "Pregnancy Weight Gain Calculator" [ref=e1677] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/pregnancy-weight-gain-calculator
+                - listitem [ref=e1678]:
+                  - link "Quizzes" [ref=e1679] [cursor=pointer]:
+                    - /url: /en-us/quizzes
+                - listitem [ref=e1680]:
+                  - link "Happy Monthiversary Printables" [ref=e1681] [cursor=pointer]:
+                    - /url: /en-us/baby/monthiversary-printables
+                - listitem [ref=e1682]:
+                  - link "Pregnancy Milestones Tracker" [ref=e1683] [cursor=pointer]:
+                    - /url: /en-us/pregnancy/pregnancy-milestones-tracker
+                - listitem [ref=e1684]:
+                  - link "Diaper Purchase Planner" [ref=e1685] [cursor=pointer]:
+                    - /url: /en-us/baby/diaper-purchase-planner
+                - listitem [ref=e1686]:
+                  - link "Baby Development Milestones" [ref=e1687] [cursor=pointer]:
+                    - /url: /en-us/development-milestones
+                - listitem [ref=e1688]:
+                  - link "Baby Growth Chart Calculator" [ref=e1689] [cursor=pointer]:
+                    - /url: /en-us/baby/growth-chart-calculator
+                - listitem [ref=e1690]:
+                  - link "Guides and Downloadables" [ref=e1691] [cursor=pointer]:
+                    - /url: /en-us/guides-and-downloadables
+            - navigation "About Us" [ref=e1692]:
+              - generic [ref=e1693]: About Us
+              - list [ref=e1694]:
+                - listitem [ref=e1695]:
+                  - link "See All About Us" [ref=e1696] [cursor=pointer]:
+                    - /url: /en-us/about-us
+                - listitem [ref=e1697]:
+                  - link "Quality and Safety" [ref=e1698] [cursor=pointer]:
+                    - /url: /en-us/about-us/quality-and-safety
+                - listitem [ref=e1699]:
+                  - link "Behind Every Baby" [ref=e1700] [cursor=pointer]:
+                    - /url: /en-us/behind-every-baby
+                - listitem [ref=e1701]:
+                  - link "Sustainability" [ref=e1702] [cursor=pointer]:
+                    - /url: /en-us/sustainability
+                - listitem [ref=e1703]:
+                  - link "Community Impact" [ref=e1704] [cursor=pointer]:
+                    - /url: /en-us/about-us/community-impact
+                - listitem [ref=e1705]:
+                  - link "Pampers Heritage" [ref=e1706] [cursor=pointer]:
+                    - /url: /en-us/about-us/pampers-heritage/article/pampers-history
+                - listitem [ref=e1707]:
+                  - link "Accessibility Statement" [ref=e1708] [cursor=pointer]:
+                    - /url: /en-us/about-us/accessibility/article/accessibility
+        - generic [ref=e1570]:
+          - img "Procter and Gamble logo" [ref=e1571]
+          - generic [ref=e1572]:
+            - paragraph [ref=e1587]:
+              - strong [ref=e1588]: © 2026 Procter & Gamble
+            - paragraph [ref=e1589]:
+              - text: The use and access to the information on this site is subject to the
+              - link "Terms & Conditions" [ref=e1590] [cursor=pointer]:
+                - /url: https://termsandconditions.pg.com/en-us/#use?web_traffic_source=direct
+              - text: ", set out in our legal agreement."
+  - alert [ref=e1591]
